@@ -307,9 +307,9 @@ binds {
 
     Mod+Ctrl+Home { toggle-column-tabbed-display; }
 
-    Mod+F1 { screenshot; }
-    Mod+F2 { screenshot-window; }
-    Mod+Shift+P { screenshot-screen; }
+    Mod+F1 { screenshot show-pointer=false; }
+    Mod+F2 { screenshot-window show-pointer=false; }
+    Mod+F3 { screenshot-screen show-pointer=false; }
 
     Mod+Shift+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
