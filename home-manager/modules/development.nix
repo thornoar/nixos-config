@@ -165,6 +165,7 @@
     clang
     clang-tools
     glibc
+    glibc.src
     glibc.static
     # minimal-bootstrap.musl-static
     cmake

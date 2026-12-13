@@ -8,7 +8,7 @@ in {
 
   home.packages = (with pkgs; [
     # graphwar
-    # playerctl
+    playerctl
     imagemagick
     graphicsmagick
     unstable.ffmpeg
@@ -20,7 +20,7 @@ in {
     signal-desktop
     telegram-desktop
     proton-vpn
-    # obs-studio
+    obs-studio
     zathura
     libnotify
     tagainijisho
@@ -58,7 +58,7 @@ in {
     # qtspim
     # xspim
     # mars-mips
-    libreoffice-still
+    libreoffice
     android-tools
     cheat
     mpd
