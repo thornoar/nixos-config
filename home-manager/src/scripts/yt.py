@@ -17,6 +17,7 @@ parser.add_argument("-x", "--clear", action = "store_true", help = "delete all i
 parser.add_argument("-e", "--edit", action = "store_true", help = "edit the cache file")
 parser.add_argument("-s", "--subs", action = "store_true", help = "whether to also download subtitles")
 parser.add_argument("-g", "--go", action = "store_true", help = "whether to visit the youtube website to search")
+parser.add_argument("-w", "--watch", action = "store_true", help = "whether to start playing the video after the download")
 parser.add_argument("-p", "--path", type = str, default = "~/media/youtube", help = "the directory to save the videos to")
 parser.add_argument("-o", "--output", type = str, default = "%(uploader)s - %(title)s [%(id)s].%(ext)s", help = "the directory to save the videos to")
 parser.add_argument("-n", "--number", type = int, default = 100, help = "the number of search results to produce")

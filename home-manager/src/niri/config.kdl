@@ -168,7 +168,7 @@ binds {
     Mod+Shift+Return { spawn "switch-port"; }
     Mod+Ctrl+B { spawn "firefox"; }
     Mod+B { spawn "pkill" "-USR1" "waybar"; }
-    Mod+Ctrl+A { spawn "swaylock"; }
+    Mod+Ctrl+L { spawn "swaylock"; }
 
     // Scratchpads
     Mod+C { spawn-sh "niri-hack scratch T"; }
@@ -191,6 +191,10 @@ binds {
     Mod+Ctrl+Space { spawn "playerctl" "play-pause"; }
     Mod+Ctrl+Shift+Down { spawn "playerctl" "next"; }
     Mod+Ctrl+Shift+Up { spawn "playerctl" "previous"; }
+    Mod+Ctrl+Right { spawn "playerctl" "position" "5+"; }
+    Mod+Ctrl+Left { spawn "playerctl" "position" "5-"; }
+    Mod+Ctrl+D { spawn "playerctl" "position" "5+"; }
+    Mod+Ctrl+A { spawn "playerctl" "position" "5-"; }
 
     // Local playback control
     Mod+Space { spawn "rmpc" "togglepause"; }
