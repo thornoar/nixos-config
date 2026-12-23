@@ -4,7 +4,7 @@ if test -f /tmp/timestamp; then
     prev="$(cat /tmp/timestamp)"
     now="$(date "+%s")"
     diff=$((now - prev))
-    if test $diff -lt 10; then
+    if test $diff -lt 3; then
         exit 0
     fi
 fi

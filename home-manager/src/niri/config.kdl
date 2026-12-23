@@ -216,6 +216,7 @@ binds {
     Mod+Shift+Backslash { spawn "rmpc" "clear"; }
     Mod+Shift+Alt+Tab { spawn-sh "rmpc clear; rmpc addrandom album 1; rmpc single off; rmpc play"; }
     Mod+Shift+Tab { spawn "chplst"; }
+    Mod+Shift+Semicolon { spawn "chplst"; }
 
     // Example brightness key mappings for brightnessctl.
     Mod+Ctrl+Apostrophe allow-when-locked=true { spawn "brightnessctl" "s" "5%+"; }
