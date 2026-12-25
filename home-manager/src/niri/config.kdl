@@ -134,8 +134,8 @@ spawn-at-startup "wpaperd" "-d"
 spawn-sh-at-startup "ZDOTDIR=/home/ramak/.config/special-terminal foot --title 'T' --app-id 'stratch'"
 spawn-sh-at-startup "ZDOTDIR=/home/ramak/.config/special-music foot --title 'M' --app-id 'stratch' zsh -c 'sleep 1; rmpc; zsh'"
 spawn-sh-at-startup "foot --title 'S' --app-id 'stratch' zsh -c 'htop; zsh'"
-spawn-sh-at-startup "foot --title 'Q' --app-id 'stratch' zsh -c 'amc; zsh'"
-spawn-sh-at-startup "foot --title 'P' --app-id 'stratch' zsh -c 'pshash --loop --impure --clip --ask-repeat; zsh'"
+spawn-sh-at-startup "foot --title 'Q' --app-id 'stratch' zsh -c 'qalc -set autocalc; zsh'"
+spawn-sh-at-startup "foot --title 'P' --app-id 'stratch' zsh -c 'pshash-v0 --loop --impure --clip --ask-repeat; zsh'"
 
 hotkey-overlay {
     skip-at-startup
