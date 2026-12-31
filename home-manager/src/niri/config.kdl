@@ -172,7 +172,7 @@ binds {
 
     // Scratchpads
     Mod+C { spawn-sh "niri-hack scratch T"; }
-    Mod+KP_Insert { spawn-sh "niri-hack scratch T"; }
+    Mod+Apostrophe { spawn-sh "niri-hack scratch T"; }
     Mod+V { spawn-sh "niri-hack scratch M"; }
     Mod+Slash { spawn-sh "niri-hack scratch M"; }
     Mod+Period { spawn-sh "niri-hack scratch M"; }
@@ -213,10 +213,10 @@ binds {
     Mod+Shift+A { spawn "rmpc" "seek" "-5"; }
     Mod+Ctrl+Shift+A { spawn "rmpc" "seek" "-15"; }
     Mod+Shift+Delete { spawn "rmpc" "clear"; }
-    Mod+Shift+Backslash { spawn "rmpc" "clear"; }
+    // Mod+Shift+Backslash { spawn "rmpc" "clear"; }
     Mod+Shift+Alt+Tab { spawn-sh "rmpc clear; rmpc addrandom album 1; rmpc single off; rmpc play"; }
     Mod+Shift+Tab { spawn "chplst"; }
-    Mod+Shift+Semicolon { spawn "chplst"; }
+    Mod+Shift+Backslash { spawn "chplst"; }
 
     // Example brightness key mappings for brightnessctl.
     Mod+Ctrl+Apostrophe allow-when-locked=true { spawn "brightnessctl" "s" "5%+"; }

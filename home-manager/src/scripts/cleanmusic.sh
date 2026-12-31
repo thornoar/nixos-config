@@ -90,6 +90,13 @@ function update_covers {
 
 function update_covers_indiv {
     for file in ./*.flac; do
+        pref="${file%*.flac}"
+        if test -f "$pref.lrc"; then
+            continue
+        fi
+        if test -f "$pref.txt"; then
+            continue
+        fi
         echo "$file"
         metaflac --export-picture-to tmp.jpg "$file"
         magick ./tmp.jpg -crop 720x+280+0 tmp.jpg

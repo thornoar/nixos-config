@@ -31,6 +31,8 @@ in {
     # sc-im
     mpv
     gimp3
+    exfatprogs
+    pandoc
     pdftk
     # adbfs-rootless
     alsa-utils

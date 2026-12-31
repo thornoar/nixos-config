@@ -28,9 +28,9 @@ bindkey "^[[1;5A" fzf-history-widget
 
 alias -- clip='wl-copy -n'
 alias -- close=exit
-alias -- decrypt='openssl enc -aes-256-cfb -iter 100 -a -d'
+alias -- decrypt='openssl enc -aes-256-cfb -iter 100 -a -d -in'
 alias -- def='dict -h dict.org'
-alias -- encrypt='openssl enc -aes-256-cfb -iter 100 -a'
+alias -- encrypt='openssl enc -aes-256-cfb -iter 100 -a -in'
 alias -- music='transmission-remote -w ~/media/workshop -a '
 alias -- film='transmission-remote -w ~/media/films -a '
 alias -- gitlog='git log --oneline --graph --decorate --all'
