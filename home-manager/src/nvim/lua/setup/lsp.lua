@@ -8,17 +8,40 @@ return {
         local myborder = "single"
 
         vim.diagnostic.config({
-            virtual_text = false
+            virtual_text = true
         })
-        local symbols = { Error = "E", Info = "I", Hint = "H", Warn = "W" }
-        for name, icon in pairs(symbols) do
-            local hl = "DiagnosticSign" .. name
-            vim.diagnostic.config({signs = {
-                text = icon,
-                texthl = hl,
-                numhl = hl,
-            }})
-        end
+        vim.diagnostic.config({
+            signs = {
+                text = {
+                    [vim.diagnostic.severity.ERROR] = "!",
+                    [vim.diagnostic.severity.WARN] = "?",
+                    [vim.diagnostic.severity.HINT] = "H",
+                    [vim.diagnostic.severity.INFO] = "I",
+                },
+                -- linehl = {
+                --     [vim.diagnostic.severity.ERROR] = "ErrorMsg",
+                --     [vim.diagnostic.severity.WARN] = "WarningMsg",
+                --     [vim.diagnostic.severity.HINT] = "HintMsg",
+                --     [vim.diagnostic.severity.INFO] = "InfoMsg",
+                -- },
+                numhl = {
+                    [vim.diagnostic.severity.ERROR] = "ErrorMsg",
+                    [vim.diagnostic.severity.WARN] = "WarningMsg",
+                    [vim.diagnostic.severity.HINT] = "HintMsg",
+                    [vim.diagnostic.severity.INFO] = "InfoMsg",
+                },
+            },
+        })
+        -- local symbols = { Error = "!", Info = "I", Hint = "H", Warn = "(?)" }
+        -- for name, icon in pairs(symbols) do
+        --     local hl = "DiagnosticSign" .. name
+        --     vim.diagnostic.config({signs = {
+        --         text = icon,
+        --         texthl = hl,
+        --         numhl = hl,
+        --     }})
+        -- end
+        -- vim.diagnostic.config({signs = { text = "(!)", texthl = "DiagnosticSignError", numhl = "DiagnosticSignError" }})
         -- vim.keymap.set("n", "<C-S-d>", function () vim.diagnostic.jump({ count = -1, float = true }) end)
         vim.keymap.set("n", "<C-d>", function () vim.diagnostic.jump({ count = 1, float = true }) end)
         -- vim.keymap.set("n", "<M-S-d>", function () vim.diagnostic.jump({ count = -1, float = true, severity = vim.diagnostic.severity.ERROR }) end)

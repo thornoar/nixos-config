@@ -92,7 +92,7 @@ require('lualine').setup{
         lualine_a = { 'mode' },
         lualine_b = { 'branch', 'diff', {
                 'diagnostics',
-                symbols = {error = 'E ', warn = 'W ', info = 'I ', hint = 'H '},
+                symbols = {error = '(!) ', warn = '(?) ', info = 'I ', hint = 'H '},
                 update_in_insert = true, -- Update diagnostics in insert mode.
             }
         },
