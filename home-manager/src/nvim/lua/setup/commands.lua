@@ -9,7 +9,7 @@ local compilefunc = {
     ['rust'] = function (name) return ('!rustc ' .. name .. ' -o rust.out && ./rust.out') end,
     ['haskell'] = function (name) return ('!runhaskell ' .. name) end,
     ['tex'] = function (name)
-        return '!latexmk -g -pdf -synctex=1 -interaction=nonstopmode -verbose ./' .. name
+        return '!latexmk -g -pdf -synctex=1 -interaction=nonstopmode -verbose -auxdir ./.aux ./' .. name
     end,
     ['typst'] = function (name) return ('!typst compile ' .. name) end,
     ['lua'] = function (name) return ('!lua ' .. name) end,
@@ -21,7 +21,7 @@ local compilefunc = {
 }
 local daemonfunc = {
     ['typst'] = function (name) return ('terminal typst watch ' .. name .. ' --root ..') end,
-    ['tex'] = function (name) return ('terminal latexmk -g -pvc -pdf -synctex=1 -interaction=nonstopmode ./' .. name) end,
+    ['tex'] = function (name) return ('terminal latexmk -g -pvc -pdf -synctex=1 -interaction=nonstopmode -auxdir ./.aux ./' .. name) end,
 }
 local compile = function (daemon, silent)
     return function ()
