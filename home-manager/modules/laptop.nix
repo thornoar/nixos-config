@@ -64,6 +64,7 @@ in {
     android-tools
     cheat
     mpd
+    mpdris2
     unstable.rmpc
     onedrive
     mailutils
