@@ -64,7 +64,7 @@ in {
     android-tools
     cheat
     mpd
-    mpdris2
+    # mpdris2-rs
     unstable.rmpc
     onedrive
     mailutils
@@ -163,6 +163,20 @@ in {
       width = "(0,1000)";
     };
     settings.urgency_normal = { timeout = 1; };
+  };
+
+  # # mpDris2
+  # xdg.configFile."mpDris2/mpDris2.conf" = config.util.dotFileMut "mpDris2.conf";
+
+  services.mpdris2-rs = {
+    enable = true;
+    notifications = rec {
+      summary = "%%state%%";
+      body = "%%title%% (%%artist%% - %%album%%)";
+      bodyPaused = body;
+      enable = true;
+      timeout = 10.0;
+    };
   };
 
   # Zathura configuration
