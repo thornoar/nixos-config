@@ -51,6 +51,7 @@ alias -- amyc='java -jar $PROJECTS/hkust-courses/COMP4121-Modern-Compiler-Constr
 alias -- record='wf-recorder -a=alsa_output.usb-Logitech_PRO_X_2_LIGHTSPEED_0000000000000000-00.analog-stereo.monitor -Dyf -F "[resolution=2880x1620]" -f'
 alias -- adb='HOME="$XDG_DATA_HOME"/android adb'
 alias -- cpi='rsync --archive --human-readable --info=progress2 --partial'
+alias -- ytmusic='yt -d -t flac -p . -o "%(title)s.%(ext)s" -l'
 # alias -- nixos-opt="manix \"\" | grep '^# ' | sed 's/^# \(.*\) (.*/\1/;s/ (.*//;s/^# //' | fzf --preview=\"manix '{}'\""
 
 export PATH="$PATH:$HOME/media/sandbox/bin:$HOME/.local/share/cargo/bin"

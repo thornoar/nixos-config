@@ -37,7 +37,7 @@
             "R":            ToggleRepeat,
             "S":            ToggleRandom,
             // "C":            ToggleConsume,
-            "X":            ToggleSingle,
+            "X":            ToggleSingleOnOff,
             "?":            ShowHelp,
             "I":            ShowCurrentSongInfo,
             "O":            ShowOutputs,

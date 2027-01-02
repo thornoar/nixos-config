@@ -64,7 +64,7 @@ in {
     android-tools
     cheat
     mpd
-    unstable.mpdris2
+    # unstable.mpdris2
     unstable.rmpc
     onedrive
     mailutils
@@ -148,7 +148,7 @@ in {
     enable = true;
     settings.global = {
       origin = "top-center";
-      offset = "${toString (config.window.windowSpaceOuter + 10)}x${toString (config.window.windowSpaceOuter + 10)}";
+      offset = "(${toString (config.window.windowSpaceOuter + 10)}, ${toString (config.window.windowSpaceOuter + 10)})";
       progress_bar = false;
       frame_width = 1;
       gap_size = 2;
@@ -164,18 +164,43 @@ in {
     };
     settings.urgency_normal = { timeout = 1; };
   };
+  systemd.user.services.dunst = {
+    Service = {
+      ExecStart = "${pkgs.dunst}/bin/dunst";
+      Restart = "always";
+    };
+
+    Install = {
+      WantedBy = [ "graphical-session.target" ];
+      # Wants = [ "mpdris2.service" ];
+    };
+  };
 
   # mpDris2
   xdg.configFile."mpDris2/mpDris2.conf" = config.util.dotFileMut "mpDris2.conf";
+  systemd.user.services.mpdris2 = {
+    Service = {
+      ExecStart = "${pkgs.unstable.mpdris2}/bin/mpDris2 --debug";
+      Restart = "always";
+      Environment = [
+        "XDG_CONFIG_HOME=%h/.config"
+      ];
+    };
+
+    Install = {
+      WantedBy = [ "dunst.service" ];
+    };
+  };
 
   # services.mpdris2-rs = {
   #   enable = true;
   #   notifications = rec {
-  #     summary = "%%state%%";
-  #     body = "%%title%% (%%artist%% - %%album%%)";
-  #     bodyPaused = body;
   #     enable = true;
-  #     timeout = 10.0;
+  #     summary = "%%title%%";
+  #     body = "%%artist%% - %%album%%";
+  #     summaryPaused = summary;
+  #     bodyPaused = body;
+  #     timeout = 1.0;
   #   };
   # };
 

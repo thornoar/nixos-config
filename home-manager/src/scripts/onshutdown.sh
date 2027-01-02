@@ -4,6 +4,7 @@ export PATH='/home/ramak/.local/bin:/run/wrappers/bin:/home/ramak/.nix-profile/b
 export XDG_RUNTIME_DIR=/run/user/1000
 
 mpd --kill
-pkill mpDris2
+
+# pkill mpDris2
 
 transmission-remote --exit

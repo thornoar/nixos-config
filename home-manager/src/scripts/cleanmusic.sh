@@ -89,7 +89,7 @@ function update_covers {
 }
 
 function update_covers_indiv {
-    for file in ./*.flac; do
+    for file in ./**/*.flac; do
         pref="${file%*.flac}"
         if test -f "$pref.lrc"; then
             continue

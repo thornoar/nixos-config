@@ -4,6 +4,7 @@ export PATH='/home/ramak/.local/bin:/run/wrappers/bin:/home/ramak/.nix-profile/b
 export XDG_RUNTIME_DIR=/run/user/1000
 
 mpd
-mpDris2 &
+
+# mpDris2 > /tmp/mpDris2 2>&1 &
 
 transmission-daemon
